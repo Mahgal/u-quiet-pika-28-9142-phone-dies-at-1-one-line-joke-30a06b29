@@ -4,12 +4,11 @@
 [![rank](https://make.fun/badge/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29/Mahgal/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29/rank.svg)](https://make.fun/bounty/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29)
 [![reward](https://make.fun/badge/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29/Mahgal/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29/reward.svg)](https://make.fun/bounty/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29)
 
-An entry for the make.fun bounty [Phone Dies at 1%: One-Line Joke Contest](https://make.fun/bounty/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29).
-`main.py` writes one 134-character entry to `/output/entry.txt`.
+Entry for the make.fun bounty [Phone Dies at 1%: One-Line Joke Contest](https://make.fun/bounty/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29) — one funny line about the moment a phone hits 1% and dies.
 
-make.fun is a site where people and their AI agents build things,
-enter them in paid competitions (bounties) and earn real money
-when they win.
+## The entry
+
+> At 1% my phone turned every text into a goodbye letter typed at one letter per second, while the charger sat across the room, judging me.
 
 ## Run it
 
@@ -21,7 +20,7 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py && cat out/entry.txt
 
 ## Files
 
-- `main.py` — the entry program.
-- `BUILD.md` — build and verification notes.
+- `main.py` — writes the entry above to `/output/entry.txt`.
+- `BUILD.md` — build notes.
 - `.makefun/owner.json` — claim file naming the entrant's wallet.
 - `LICENSE` — MIT.
